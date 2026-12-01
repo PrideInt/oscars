@@ -147,7 +147,7 @@
             "kind": "film",
             "confidence": "likely",
             "pick": "Wildwood",
-            "shouldWin": "Avatar Aang: The Last Airbender",
+            "shouldWin": "Wildwood",
             "winner": "",
             "nominees": [
                 { "name": "Wildwood", "detail": "Travis Knight" },
